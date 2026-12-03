@@ -1,4 +1,4 @@
-const LIFF_URL = `https://liff.line.me/${import.meta.env.VITE_LIFF_ID}`;
+const LINE_ACCOUNT_URL = `https://line.me/R/oaMessage/${import.meta.env.VITE_LINE_BASIC_ID}/`;
 
 const menuButtons = [
   "サブスク登録",
@@ -51,7 +51,7 @@ export const Landing = () => {
         </p>
       </section>
       <a
-        href={LIFF_URL}
+        href={LINE_ACCOUNT_URL}
         className="block rounded-xl bg-[#0d6b56] px-4 py-3 text-center !text-white no-underline"
       >
         LINEと連携したサブスク管理アプリはこちら
